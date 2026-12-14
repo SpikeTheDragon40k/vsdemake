@@ -1,12 +1,74 @@
-# Game files and anything derived from them: never commit.
+# =============================================================================
+# GENERATED OUTPUT - NEVER COMMIT
+# =============================================================================
+
+# Patcher output: user's game data and converted assets
 vs-1.0/
 work/
 *.asar
 *.vspack
 vs-1.0.sha256
 
+# Build artifacts (engine)
 build/
 out/
-node_modules/
+
+# XDK build logs (Windows)
 engine/xdk/build-*.log
+
+# libxenon or test tool output
+engine/libxenon/output/
+engine/test/output/
+
+# Bundle archives for console deployment
 *.bundle
+
+# =============================================================================
+# IDE and Editor Files - Optional to commit but generally ignored
+# =============================================================================
+
+# Visual Studio (XDK project)
+.vscode/**
+*.vsignore
+
+# Vim/Neovim sessions and swaps
+*~
+.swp
+.swo
+*.bak
+
+# Emacs
+.*.swp
+*~
+session-cache-*.db
+
+# macOS temporary files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# =============================================================================
+# Test Artifacts - Usually OK to commit fixtures, ignore dumps
+# =============================================================================
+
+# Screenshot test outputs
+test_screenshots/
+regression_frames/
+frames/
+
+# Audio dump files from testing (large)
+*.wav
+debug_audio.*
+
+# Bundle output for deployment
+deploy_bundle/
+
+# =============================================================================
+# Package Manager Caches - OK to ignore or commit based on project policy
+# =============================================================================
+
+# npm cache
+node_modules/.cache/
+
+# yarn cache (if used)
+.yarn/cache/
